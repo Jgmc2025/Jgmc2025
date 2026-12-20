@@ -1,9 +1,11 @@
 # Olá, eu sou João Gabriel 👋
 
-Engenheiro de Software construindo plataformas com Python, JavaScript, TypeScript, React, Node.js, NestJS, Java e Go, com integrações de IA — sempre com uma mentalidade criativa e de dono do produto.
+Engenheiro de IA Júnior e desenvolvedor full-stack. Crio automações, agentes de IA e plataformas web com Python, JavaScript, TypeScript, React, Node.js, NestJS, Java e Go — sempre com uma mentalidade criativa e de dono do produto.
 
 - 🎓 Sistemas de Informação — Centro de Informática, UFPE (05/2025 – 12/2028, previsão)
 - 🎓 Engenharia de Telecomunicações — UFPE (04/2023 – 04/2024)
+- 🤖 Junior AI Engineer @ Wcontag Contabilidade Empresarial — 12/2026 – atual
+- 📈 Growth Marketing Intern @ Segsat Tecnologia — 12/2026 – atual
 - 💼 Full Stack Engineer @ Creatorsfy (Berzerk Club) — 12/2025 – 07/2026
 - 🧑‍🏫 Monitor de Introdução à Programação (Python) na UFPE — 09/2025 – 07/2026, mais de 50 estudantes auxiliados
 - 🛠️ Python · JavaScript · TypeScript · Java · Go · React · Node.js · NestJS · Docker · Git/GitLab · Inteligência Artificial (IA) · Análise de Dados
@@ -14,6 +16,23 @@ Engenheiro de Software construindo plataformas com Python, JavaScript, TypeScrip
 ---
 
 ### 💼 Experiência
+
+**Junior AI Engineer (PJ) — Wcontag Contabilidade Empresarial** · 12/2026 – atual · Recife (híbrido)
+- Efetivado após o estágio, atuo na transformação digital de um escritório de contabilidade
+- Automações e integrações entre sistemas, planilhas e aplicativos
+- Agentes de IA para consulta e classificação de informações
+- Plataformas web em TypeScript: área do cliente com relatórios contábeis, emissão de notas fiscais de serviço e fluxo de caixa
+- Docker, testes, documentação técnica e boas práticas de segurança e proteção de dados
+
+**AI Engineer Intern — Wcontag Contabilidade Empresarial** · 10/2026 – 12/2026 · Recife (híbrido)
+- Mapeamento, documentação e padronização de processos internos com levantamento de requisitos
+- Configuração, testes e implementação de automações e integrações
+- Uso supervisionado de ferramentas de IA e agentes para organizar e classificar informações
+
+**Growth Marketing Intern — Segsat Tecnologia** · 12/2026 – atual · Recife (presencial)
+- Projetos de informatização da empresa, apoio à programação e ao monitoramento técnico de redes digitais
+- Parte gráfica de sites, animações, ilustrações, vídeos e apresentações multimídia
+- Edição de áudio e imagem, tratamento de imagens e apoio ao design de produto, com uso de IA no dia a dia
 
 **Full Stack Engineer — Berzerk Club (Creatorsfy)** · 12/2025 – 07/2026 · Brasil
 - Desenvolvimento full-stack na Creatorsfy, projeto da Berzerk Club que conecta marcas a influenciadores para a divulgação de produtos
@@ -65,11 +84,11 @@ Engenheiro de Software construindo plataformas com Python, JavaScript, TypeScrip
 
 ### 🧰 Stack
 
-`Python` `JavaScript` `TypeScript` `Java` `Go` `React` `Node.js` `NestJS` `Docker` `Git` `GitLab` `HTML5` `CSS3` `Inteligência Artificial (IA)` `Análise de Dados`
+`Python` `JavaScript` `TypeScript` `Java` `Spring AI` `Go` `React` `Node.js` `NestJS` `Docker` `Git` `GitLab` `HTML5` `CSS3` `Inteligência Artificial (IA)` `Análise de Dados`
 
 ### 🎯 Competências
 
-`Desenvolvimento Full-Stack` `Arquitetura e Design de APIs` `SCRUM` `Integração com IA` `Análise de Dados` `Desenvolvimento Java com IA` `Criatividade e dedicação na resolução de problemas`
+`Agentes de IA` `Automação de Processos` `Desenvolvimento Full-Stack` `Arquitetura e Design de APIs` `SCRUM` `Integração com IA` `Análise de Dados` `Desenvolvimento Java com IA` `Criatividade e dedicação na resolução de problemas`
 
 ### 📚 Certificações
 
